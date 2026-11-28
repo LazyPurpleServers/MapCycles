@@ -399,8 +399,8 @@
 		}
 		"79"
 		{
-			"map" "mvm_whitecliff_rc4a"
-			"popfile" "mvm_whitecliff_rc4a_adv_metal_march"
+			"map" "mvm_whitecliff_r6"
+			"popfile" "mvm_whitecliff_rc6_adv_metal_march"
 		}
 		"80"
 		{
