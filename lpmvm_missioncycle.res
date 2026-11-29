@@ -3,7 +3,7 @@
 	"categories" "1"
 	"1"
 	{
-		"count" "157"
+		"count" "156"
 		
 		"1"
 		{
@@ -652,8 +652,8 @@
 		}
 		"130"
 		{
-			"map" "mvm_midtown_b3"
-			"popfile" "mvm_midtown_b3_adv_streetlight_signal"
+			"map" "mvm_heatrock_rc6a"
+			"popfile" "mvm_heatrock_rc6a_adv_heated_argument"
 		}
 		"131"
 		{
@@ -784,11 +784,6 @@
 		{
             "map" "mvm_decompose_rc7"
             "popfile" "mvm_decompose_rc7_adv_ghoulish_genesis"
-        }
-		"157"
-		{
-            "map" "mvm_heatrock_rc6a"
-            "popfile" "mvm_heatrock_rc6a_adv_heated_argument"
         }
 	//	"put number here"
 	//	{
