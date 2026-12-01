@@ -742,8 +742,8 @@
         }
 		"148"
 		{
-			"map" "mvm_starcoast_b5b"
-			"popfile" "mvm_starcoast_b5b_adv_brokenparts"
+			"map" "mvm_starcoast_b6"
+			"popfile" "mvm_starcoast_b6_adv_brokenparts"
 		}
 		"149"
 		{
