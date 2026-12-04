@@ -3,7 +3,7 @@
 	"categories" "1"
 	"1"
 	{
-		"count" "182"
+		"count" "181"
 
 		// REGULAR MAPS (MvM Servers 1 - 3)
 
@@ -294,8 +294,8 @@
 		}
 		"58"
 		{
-			"map" "mvm_shipper_b4"
-			"popfile" "mvm_shipper_b4"
+			"map" "mvm_starcoast_b5b"
+			"popfile" "mvm_starcoast_b5b_adv_brokenparts"
 		}
 		"59"
 		{
@@ -914,11 +914,6 @@
 		{
 			"map" "mvm_overgreen"
 			"popfile" "mvm_overgreen_advanced1"
-		}
-		"182"
-		{
-			"map" "mvm_starcoast_b5b"
-			"popfile" "mvm_starcoast_b5b_adv_brokenparts"
 		}
 //		"insertnumberhere"
 //		{
