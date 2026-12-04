@@ -3,7 +3,7 @@
 	"categories" "1"
 	"1"
 	{
-		"count" "156"
+		"count" "155"
 		
 		"1"
 		{
@@ -292,9 +292,9 @@
 		}
 		"58"
 		{
-			"map" "mvm_shipper_b4"
-			"popfile" "mvm_shipper_b4"
-		}
+            "map" "mvm_decompose_rc7"
+            "popfile" "mvm_decompose_rc7_adv_ghoulish_genesis"
+        }
 		"59"
 		{
 			"map" "mvm_scrapyard_rc2a"
@@ -779,11 +779,6 @@
 		{
             "map" "mvm_deathpour_rc1"
             "popfile" "mvm_deathpour_rc1_int_technical_terror"
-        }
-		"156"
-		{
-            "map" "mvm_decompose_rc7"
-            "popfile" "mvm_decompose_rc7_adv_ghoulish_genesis"
         }
 	//	"put number here"
 	//	{
